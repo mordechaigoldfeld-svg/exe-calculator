@@ -1,0 +1,5 @@
+#subtract a from b
+
+
+def sub(a,b):
+  return a-b
